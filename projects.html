@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Technical project breakdowns by Ng Jun Yong: Unity URP Procedural Weathering, NPC Personality System (ICDXA 2026), C++ OpenGL Robot Simulation, and Unity gameplay projects."
+  />
+  <title>Projects — Ng Jun Yong</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <!-- === Global Navigation === -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html">Ng Jun Yong<span class="brand-dot">.</span></a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-links" id="primaryNav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./projects.html" class="nav-link is-active" aria-current="page">Projects</a>
+        <a
+          href="./assets/docs/NgJunYong_Resume.pdf"
+          class="nav-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume
+        </a>
+        <a
+          href="REPLACE_WITH_YOUR_GITHUB_URL"
+          class="nav-link nav-link-accent"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- === Page Header & Category Filters === -->
+    <section class="page-intro">
+      <p class="eyebrow">Engineering Breakdowns</p>
+      <h1 class="page-title">Selected Projects</h1>
+      <p class="page-subtitle">
+        Technical architecture, rendering pipelines, AI dialogue systems, and gameplay engineering
+        work across Unity URP, C#, C++, and OpenGL.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+          All (<span data-filter-count="all">4</span>)
+        </button>
+        <button type="button" class="filter-btn" data-filter="graphics" aria-pressed="false">
+          Graphics &amp; Shaders
+        </button>
+        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">
+          AI &amp; Research
+        </button>
+        <button type="button" class="filter-btn" data-filter="gameplay" aria-pressed="false">
+          Gameplay Systems
+        </button>
+      </div>
+    </section>
+
+    <!-- === Detailed Project List === -->
+    <section class="project-detail-list" id="projectList" aria-label="Project Case Studies">
+      <!-- Project 1: FYP Weathering -->
+      <article class="project-detail" id="fyp-weathering" data-categories="graphics">
+        <div class="project-media">
+          <img
+            src="./assets/images/fyp-weathering.jpg"
+            alt="Real-Time Procedural Weathering System rendered in Unity URP"
+            data-fallback-img
+          />
+          <div class="media-fallback" aria-hidden="true">
+            <span class="fallback-label">RENDER PREVIEW MISSING</span>
+            <span class="fallback-hint">Add screenshot: ./assets/images/fyp-weathering.jpg</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-meta">Final Year Project · Solo Developer · Unity URP (PC)</div>
+          <h2 class="project-detail-title">Real-Time Procedural Weathering System</h2>
+          <p class="project-detail-summary">
+            A real-time environmental weathering and atmospheric pipeline engineered for Unity URP,
+            enabling dynamic cross-material surface degradation and global weather transitions without
+            manual texture authoring per state.
+          </p>
+
+          <ul class="detail-bullets">
+            <li>
+              <strong>Decoupled Uber Shader:</strong> Authored modular HLSL and Shader Graph passes
+              supporting real-time snow accumulation, surface wetness, and procedural rust/wear
+              masking via ambient occlusion, vertex color, and procedural noise.
+            </li>
+            <li>
+              <strong>Global Weather Controller:</strong> Built a centralized C# controller driving
+              shader globals across all scene materials in lockstep for coherent world-wide weather
+              transitions.
+            </li>
+            <li>
+              <strong>GPU Procedural Compute Pipeline:</strong> Implemented Compute Shader workflows
+              to offload procedural heightmap/erosion state updates to the GPU for real-time PC
+              performance.
+            </li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">Unity URP</span>
+            <span class="tag">C#</span>
+            <span class="tag">HLSL</span>
+            <span class="tag">Compute Shaders</span>
+            <span class="tag">Shader Graph</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-primary btn-sm"
+              href="REPLACE_WITH_FYP_DEMO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Demo Video ↗
+            </a>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="REPLACE_WITH_FYP_REPO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Source Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: NPC Personality System -->
+      <article class="project-detail" id="npc-personality" data-categories="ai gameplay">
+        <div class="project-media">
+          <img
+            src="./assets/images/npc-personality.jpg"
+            alt="NPC Personality System architecture and dialogue interface in Unity"
+            data-fallback-img
+          />
+          <div class="media-fallback" aria-hidden="true">
+            <span class="fallback-label">SYSTEM PREVIEW MISSING</span>
+            <span class="fallback-hint">Add screenshot: ./assets/images/npc-personality.jpg</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-meta">AI &amp; Academic Research · Accepted at ICDXA 2026</div>
+          <h2 class="project-detail-title">NPC Personality &amp; Emotion Mapping System</h2>
+          <p class="project-detail-summary">
+            An affective NPC dialogue and behavior architecture combining transformer-based NLP with
+            psychological trait modeling so characters respond dynamically based on both stable
+            personality and shifting emotional state.
+          </p>
+
+          <ul class="detail-bullets">
+            <li>
+              <strong>Affective State Modeling:</strong> Mapped Big-Five (OCEAN) personality traits
+              onto the 3D Valence–Arousal–Dominance (VAD/PAD) emotional space to modulate emotion
+              decay and reactivity.
+            </li>
+            <li>
+              <strong>Transformer Integration:</strong> Integrated a RoBERTa transformer pipeline with
+              Unity C# runtime logic to classify player input sentiment and select/generate
+              personality-consistent replies and expressions.
+            </li>
+            <li>
+              <strong>Peer-Reviewed Publication:</strong> Research paper accepted for publication at
+              the 5th International Conference on Digital Transformation and Applications (ICDXA 2026).
+            </li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">RoBERTa</span>
+            <span class="tag">OCEAN / VAD-PAD</span>
+            <span class="tag">NLP</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-primary btn-sm"
+              href="REPLACE_WITH_NPC_DEMO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Demo Video ↗
+            </a>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="REPLACE_WITH_NPC_REPO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Source Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Hierarchical 3D Robot Simulation -->
+      <article class="project-detail" id="opengl-robot" data-categories="graphics">
+        <div class="project-media">
+          <img
+            src="./assets/images/opengl-robot.jpg"
+            alt="Hierarchical 3D Robot Simulation rendered in C++ and OpenGL"
+            data-fallback-img
+          />
+          <div class="media-fallback" aria-hidden="true">
+            <span class="fallback-label">OPENGL RENDER MISSING</span>
+            <span class="fallback-hint">Add screenshot: ./assets/images/opengl-robot.jpg</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-meta">Low-Level Graphics Programming · C++ &amp; OpenGL</div>
+          <h2 class="project-detail-title">Hierarchical 3D Robot Simulation</h2>
+          <p class="project-detail-summary">
+            An interactive articulated 3D robot simulation written in C++ using raw OpenGL without a
+            game engine, focusing on matrix stacks, forward kinematics, camera control, and lighting.
+          </p>
+
+          <ul class="detail-bullets">
+            <li>
+              <strong>Hierarchical Transformations:</strong> Built parent-child transformation chains
+              (forward kinematics) so limb and joint rotations propagate accurately down the
+              articulated hierarchy.
+            </li>
+            <li>
+              <strong>Interactive Animation &amp; Cameras:</strong> Implemented articulated keyframe
+              animations alongside switchable interactive camera views for scene inspection.
+            </li>
+            <li>
+              <strong>Lighting &amp; Shadows:</strong> Configured real-time OpenGL lighting models and
+              shadow rendering to accentuate 3D silhouette and joint depth.
+            </li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">C++</span>
+            <span class="tag">OpenGL</span>
+            <span class="tag">Forward Kinematics</span>
+            <span class="tag">3D Lighting</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-secondary btn-sm"
+              href="REPLACE_WITH_ROBOT_REPO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Source Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: Chichi's Bizarre Adventure -->
+      <article class="project-detail" id="chichi-adventure" data-categories="gameplay">
+        <div class="project-media">
+          <img
+            src="./assets/images/chichi-adventure.jpg"
+            alt="Gameplay screenshot from Chichi's Bizarre Adventure in Unity"
+            data-fallback-img
+          />
+          <div class="media-fallback" aria-hidden="true">
+            <span class="fallback-label">GAMEPLAY SCREENSHOT MISSING</span>
+            <span class="fallback-hint">Add screenshot: ./assets/images/chichi-adventure.jpg</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-meta">Gameplay Programming · 3-Person Team · Unity</div>
+          <h2 class="project-detail-title">Chichi's Bizarre Adventure</h2>
+          <p class="project-detail-summary">
+            A 3D puzzle-adventure game developed collaboratively in Unity, focusing on responsive
+            player interactions, modular environmental puzzles, and structured level progression.
+          </p>
+
+          <ul class="detail-bullets">
+            <li>
+              <strong>Core Gameplay Architecture:</strong> Defined and implemented the primary
+              gameplay loop, interactive triggers, and state-driven puzzle logic in C#.
+            </li>
+            <li>
+              <strong>Puzzle &amp; Level Design:</strong> Designed multi-stage environmental puzzles
+              balancing clear player affordances with escalating mechanical complexity.
+            </li>
+            <li>
+              <strong>Cross-Discipline Collaboration:</strong> Integrated gameplay scripts smoothly
+              with 3D assets and level layouts inside a 3-person team workflow.
+            </li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">Gameplay Mechanics</span>
+            <span class="tag">Puzzle Design</span>
+          </div>
+
+          <div class="project-links">
+            <a
+              class="btn btn-primary btn-sm"
+              href="REPLACE_WITH_CHICHI_DEMO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Play / Demo ↗
+            </a>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="REPLACE_WITH_CHICHI_REPO_URL"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Source Code
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- === Global Footer === -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>
+        &copy; <span data-current-year>2026</span> Ng Jun Yong · Kuala Lumpur, Malaysia
+      </span>
+      <nav class="footer-links" aria-label="External Profiles">
+        <a href="REPLACE_WITH_YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="REPLACE_WITH_YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ngjy-wm23@student.tarc.edu.my">Email</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

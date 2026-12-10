@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Ng Jun Yong — Junior Gameplay Programmer & Technical Artist specializing in Unity URP, HLSL Compute Shaders, C++, and OpenGL."
+  />
+  <title>Ng Jun Yong — Gameplay Programmer &amp; Technical Artist</title>
+
+  <!-- Typography: Inter for UI readability, JetBrains Mono for technical metadata -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <!-- === Global Navigation === -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <!-- <a class="brand" href="./index.html">Ng Jun Yong<span class="brand-dot">.</span></a> -->
+        <a></a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-links" id="primaryNav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="./projects.html" class="nav-link">Projects</a>
+        <a
+          href="./assets/docs/NgJunYong_Resume.pdf"
+          class="nav-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume
+        </a>
+        <a
+          href="REPLACE_WITH_YOUR_GITHUB_URL"
+          class="nav-link nav-link-accent"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <!-- === Hero Section === -->
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Seeking Internship · 4 Jan 2027 – 23 May 2027</span>
+        </div>
+
+        <h1 class="hero-name">Ng Jun Yong</h1>
+        <p class="hero-role">Junior Gameplay Programmer &amp; Technical Artist</p>
+
+        <p class="hero-summary">
+          Computer Science (Interactive Software Technology) undergraduate at TAR UMT specializing in
+          real-time rendering pipelines, Unity URP shader architecture, GPGPU compute shaders, and
+          gameplay systems in C# and C++.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./projects.html">Explore Projects →</a>
+          <a
+            class="btn btn-secondary"
+            href="./assets/docs/NgJunYong_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Resume (PDF)
+          </a>
+          <a
+            class="btn btn-secondary"
+            href="REPLACE_WITH_YOUR_LINKEDIN_URL"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            id="copyEmailBtn"
+            data-email="ngjy-wm23@student.tarc.edu.my"
+          >
+            Copy Email
+          </button>
+        </div>
+      </div>
+
+      <div class="avatar-frame">
+        <img
+          src="./assets/images/portrait.jpeg"
+          alt="Ng Jun Yong formal portrait"
+          data-fallback-img
+        />
+        <div class="media-fallback" aria-hidden="true">
+          <span class="fallback-initials">NJY</span>
+          <span class="fallback-hint">./assets/images/portrait.jpeg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- === Key Credentials Strip === -->
+    <section class="metrics-grid" aria-label="Key Credentials">
+      <div class="metric-card">
+        <div class="metric-value">3.86 / 4.00</div>
+        <div class="metric-label">Current CGPA · TAR UMT</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">ICDXA 2026</div>
+        <div class="metric-label">Accepted Conference Paper</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">URP / HLSL</div>
+        <div class="metric-label">Shaders &amp; Compute Pipelines</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">Ex-Intern</div>
+        <div class="metric-label">Innovation 21 · Game Team</div>
+      </div>
+    </section>
+
+    <!-- === Featured Projects Preview === -->
+    <section class="section-block" aria-labelledby="featured-projects-heading">
+      <div class="section-header">
+        <h2 id="featured-projects-heading" class="section-title">Featured Engineering Projects</h2>
+        <a class="section-link" href="./projects.html">View full breakdowns →</a>
+      </div>
+
+      <div class="projects-grid">
+        <a class="project-card" href="./projects.html#fyp-weathering">
+          <div>
+            <div class="project-meta">Final Year Project · Real-Time Graphics</div>
+            <h3 class="project-title">Real-Time Procedural Weathering System (Unity URP)</h3>
+            <p class="project-desc">
+              Decoupled URP Uber Shader and global C# weather controller driving dynamic environmental
+              weathering effects paired with GPGPU Compute Shader workflows.
+            </p>
+          </div>
+          <div class="tag-list">
+            <span class="tag">Unity URP</span>
+            <span class="tag">HLSL</span>
+            <span class="tag">Compute Shaders</span>
+            <span class="tag">Shader Graph</span>
+          </div>
+        </a>
+
+        <a class="project-card" href="./projects.html#npc-personality">
+          <div>
+            <div class="project-meta">AI &amp; Research · Accepted at ICDXA 2026</div>
+            <h3 class="project-title">NPC Personality &amp; Emotion Mapping System</h3>
+            <p class="project-desc">
+              Integrated RoBERTa transformer inference with Big-Five (OCEAN) traits and the VAD/PAD
+              affective framework to drive dynamic NPC dialogue and animated expressions.
+            </p>
+          </div>
+          <div class="tag-list">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">RoBERTa</span>
+            <span class="tag">VAD / PAD</span>
+          </div>
+        </a>
+
+        <a class="project-card" href="./projects.html#opengl-robot">
+          <div>
+            <div class="project-meta">Low-Level Graphics · C++</div>
+            <h3 class="project-title">Hierarchical 3D Robot Simulation</h3>
+            <p class="project-desc">
+              Interactive 3D articulated robot built from scratch in C++ and OpenGL featuring chained
+              hierarchical transformations, keyframe animation, cameras, lighting, and shadows.
+            </p>
+          </div>
+          <div class="tag-list">
+            <span class="tag">C++</span>
+            <span class="tag">OpenGL</span>
+            <span class="tag">3D Transformations</span>
+          </div>
+        </a>
+
+        <a class="project-card" href="./projects.html#chichi-adventure">
+          <div>
+            <div class="project-meta">Gameplay Engineering · 3-Person Team</div>
+            <h3 class="project-title">Chichi's Bizarre Adventure</h3>
+            <p class="project-desc">
+              3D puzzle-adventure game developed in Unity. Designed and implemented core gameplay
+              mechanics, puzzle interaction logic, and level progression systems.
+            </p>
+          </div>
+          <div class="tag-list">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">Gameplay Systems</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- === Experience, Publication & Events === -->
+    <section class="section-block" aria-labelledby="background-heading">
+      <div class="section-header">
+        <h2 id="background-heading" class="section-title">Experience, Research &amp; Events</h2>
+      </div>
+
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-meta">Oct 2024 – Jan 2025 · Mid Valley City, KL</div>
+          <h3 class="info-title">Junior Game Developer Intern — Innovation 21 Sdn. Bhd.</h3>
+          <p class="info-desc">
+            Worked with the Game Team to develop a prototype mini-game and create 3D assets integrated
+            directly into the production pipeline.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="info-meta">ICDXA 2026 · Accepted Conference Paper</div>
+          <h3 class="info-title">OCEAN-to-Valence–Arousal–Dominance Mapping Framework</h3>
+          <p class="info-desc">
+            <em>The Preliminary Study of an OCEAN-to-Valence–Arousal–Dominance Mapping Framework for
+            NPC Dialogue and Animated Expression</em>, accepted at the 5th International Conference on
+            Digital Transformation and Applications.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="info-meta">2026 · Industry Showcase &amp; Game Jam</div>
+          <h3 class="info-title">LEVEL UP Expo &amp; Global Game Jam Malaysia</h3>
+          <p class="info-desc">
+            Showcased a 3D game project at LEVEL UP Expo (2026) and built a playable game prototype
+            within 48 hours at Global Game Jam (2026).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- === Technical Stack === -->
+    <section class="section-block" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <h2 id="skills-heading" class="section-title">Technical Stack</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Graphics &amp; Shaders</h3>
+          <p class="skill-items">
+            Unity URP, HLSL, Shader Graph, Compute Shaders, OpenGL, DirectX, CUDA, OpenXR
+          </p>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Programming</h3>
+          <p class="skill-items">
+            C++, C#, C, Python, Java, OpenMP, MPI
+          </p>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools &amp; Platforms</h3>
+          <p class="skill-items">
+            Unity (2D/3D/VR), Git, GitHub, GitLab, Visual Studio, CMake, Firebase, React, Android Studio
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- === Global Footer === -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>
+        &copy; <span data-current-year>2026</span> Ng Jun Yong · Kuala Lumpur, Malaysia
+      </span>
+      <nav class="footer-links" aria-label="External Profiles">
+        <a href="REPLACE_WITH_YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="REPLACE_WITH_YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ngjy-wm23@student.tarc.edu.my">Email</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
